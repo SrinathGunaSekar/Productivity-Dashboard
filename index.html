@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productivity Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">    
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1><i class="fa-solid fa-gauge-high"></i> Productivity Dashboard</h1>
+        </header>
+        <section class="card greeting-card">
+            <h2 id="greeting">Good Morning</h2>
+        </section>
+        <section class="card clock-card">
+
+            <h3>Current Date</h3>
+            <p id="date">Saturday, July 26, 2026</p>
+
+            <h3>Current Time</h3>
+            <h1 id="clock">10:45:30 AM</h1>
+
+            <div class="controls">
+
+                <button id="formatBtn">
+                    Switch to 24-Hour
+                </button>
+
+                <button id="themeBtn">
+                    🌙 Dark Mode
+                </button>
+
+                <select id="timezone">
+                    <option value="Asia/Kolkata">India</option>
+                    <option value="Europe/London">London</option>
+                    <option value="America/New_York">New York</option>
+                    <option value="Asia/Tokyo">Tokyo</option>
+                    <option value="Australia/Sydney">Sydney</option>
+                </select>
+
+            </div>
+
+        </section>
+        <section class="card stopwatch-card">
+
+            <h2>Stopwatch</h2>
+
+            <h1 id="stopwatch">
+                00:00:00
+            </h1>
+
+            <div class="buttons">
+                <button id="startStopwatch">Start</button>
+                <button id="pauseStopwatch">Pause</button>
+                <button id="resetStopwatch">Reset</button>
+            </div>
+
+        </section>
+        <section class="card timer-card">
+
+            <h2>Countdown Timer</h2>
+
+            <input
+                type="number"
+                id="timerInput"
+                placeholder="Enter Seconds"
+                min="1">
+
+            <h1 id="countdown">
+                00:00:00
+            </h1>
+
+            <div class="buttons">
+                <button id="startTimer">Start</button>
+                <button id="pauseTimer">Pause</button>
+                <button id="resetTimer">Reset</button>
+            </div>
+
+        </section>
+
+        <section class="card world-clock-card">
+
+    <h2>World Clock</h2>
+
+    <div class="world-clocks">
+
+        <div class="city">
+            <h3>🇮🇳 India</h3>
+            <p id="indiaClock"></p>
+        </div>
+
+        <div class="city">
+            <h3>🇬🇧 London</h3>
+            <p id="londonClock"></p>
+        </div>
+
+        <div class="city">
+            <h3>🇺🇸 New York</h3>
+            <p id="newYorkClock"></p>
+        </div>
+
+        <div class="city">
+            <h3>🇯🇵 Tokyo</h3>
+            <p id="tokyoClock"></p>
+        </div>
+
+        <div class="city">
+            <h3>🇦🇺 Sydney</h3>
+            <p id="sydneyClock"></p>
+        </div>
+
+    </div>
+
+</section>
+
+    </div>
+    <script src="script.js"></script>
+
+</body>
+</html>
